@@ -1,0 +1,9 @@
+<resources>
+    <color name="forest">#255C49</color>
+    <color name="forest_dark">#174334</color>
+    <color name="mint">#E6F2EA</color>
+    <color name="paper">#F7F8F3</color>
+    <color name="ink">#1E2924</color>
+    <color name="muted">#65736B</color>
+    <color name="white">#FFFFFF</color>
+</resources>
